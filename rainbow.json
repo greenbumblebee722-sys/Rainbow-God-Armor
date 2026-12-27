@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "god:rainbow"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "god:rainbow"
+   }
+  ]
+ }
+}
