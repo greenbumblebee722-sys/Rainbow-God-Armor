@@ -1,0 +1,12 @@
+name: Build mod
+on: [push, workflow_dispatch]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: cd mod && zip -r ../GodArmor-fabric-1.21.11.jar .
+      - uses: actions/upload-artifact@v4
+        with:
+          name: GodArmor
+          path: GodArmor-fabric-1.21.11.jar
